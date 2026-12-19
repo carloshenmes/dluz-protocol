@@ -43,14 +43,14 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
         _grantRole(MANAGER_ROLE, _admin);
     }
 
-    /// @notice Deposit BCT/NCT and receive dCARBON 1:1
+    /// @notice Deposit CHAR (biochar removal, Base) as the accepted backing token and receive dCARBON 1:1
     function deposit(address token, uint256 amount) external nonReentrant {
         if (paused) revert BridgePaused();
         if (!acceptedTokens[token]) revert TokenNotAccepted();
         if (amount == 0) revert ZeroAmount();
-
-        IERC20(token).safeTransferFrom(msg.sender, address(this), amount);
         
+        IERC20(token).safeTransferFrom(msg.sender, address(this), amount);
+
         totalDeposited[token] += amount;
         userDeposits[msg.sender][token] += amount;
         totalBacked += amount;
@@ -60,7 +60,7 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
         emit Deposit(msg.sender, token, amount);
     }
 
-    /// @notice Withdraw: burn dCARBON and get back BCT/NCT
+    /// @notice Withdraw: burn dCARBON and get back CHAR (biochar removal, Base)
     function withdraw(address token, uint256 amount) external nonReentrant {
         if (!acceptedTokens[token]) revert TokenNotAccepted();
         if (amount == 0) revert ZeroAmount();
@@ -81,13 +81,13 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
         if (amount == 0) revert ZeroAmount();
 
         dcarbon.burnFrom(msg.sender, amount);
-        // BCT stays locked forever = carbon permanently retired
+        // CHAR stays locked forever = carbon permanently retired
         totalBacked -= amount;
 
         emit Retire(msg.sender, amount, reason);
     }
 
-    // --- Admin ---
+    // --- Admin: addToken(CHAR) accepts CHAR (biochar removal, Base) as backing token ---
 
     function addToken(address token) external onlyRole(MANAGER_ROLE) {
         acceptedTokens[token] = true;
@@ -104,7 +104,7 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
         emit Paused(_paused);
     }
 
-    /// @notice Total BCT/NCT backing all dCARBON in circulation
+    /// @notice Total CHAR (biochar removal, Base) backing all dCARBON in circulation
     function getBackingBalance(address token) external view returns (uint256) {
         return IERC20(token).balanceOf(address(this));
     }
