@@ -90,17 +90,13 @@ contract TeamVesting is Ownable, ReentrancyGuard {
         require(!schedule.revoked, "Already revoked");
         require(schedule.totalAmount > 0, "No vesting");
 
-        uint256 unvested = schedule.totalAmount - schedule.claimed - claimable(beneficiary);
-        schedule.revoked = true;
-
-        // Claim pending for beneficiary
         uint256 pending = claimable(beneficiary);
+        uint256 unvested = schedule.totalAmount - schedule.claimed - pending;
+        schedule.revoked = true;
         if (pending > 0) {
             schedule.claimed += pending;
             dluz.safeTransfer(beneficiary, pending);
         }
-
-        // Return unvested to owner
         if (unvested > 0) {
             dluz.safeTransfer(owner(), unvested);
         }
