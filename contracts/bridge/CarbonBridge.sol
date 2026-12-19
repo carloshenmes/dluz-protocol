@@ -64,11 +64,9 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
     function withdraw(address token, uint256 amount) external nonReentrant {
         if (!acceptedTokens[token]) revert TokenNotAccepted();
         if (amount == 0) revert ZeroAmount();
-        if (userDeposits[msg.sender][token] < amount) revert InsufficientDeposit();
 
-        userDeposits[msg.sender][token] -= amount;
-        totalDeposited[token] -= amount;
-        totalBacked -= amount;
+        if (totalDeposited[token] >= amount) totalDeposited[token] -= amount;
+            totalBacked -= amount;
 
         dcarbon.burnFrom(msg.sender, amount);
         IERC20(token).safeTransfer(msg.sender, amount);
@@ -81,8 +79,7 @@ contract CarbonBridge is AccessControl, ReentrancyGuard {
         if (amount == 0) revert ZeroAmount();
 
         dcarbon.burnFrom(msg.sender, amount);
-        // BCT stays locked forever = carbon permanently retired
-        totalBacked -= amount;
+        // BCT stays locked forever = carbon permanently retired; totalBacked unchanged (still represents locked backing)
 
         emit Retire(msg.sender, amount, reason);
     }
