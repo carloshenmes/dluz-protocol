@@ -96,10 +96,10 @@ export function HeroSection() {
           className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto"
         >
           {[
-            { label: t("hero.stat.hectares"), value: "12,500+" },
-            { label: t("hero.stat.tco2"), value: "50,000+" },
-            { label: t("hero.stat.energy"), value: "3,200" },
-            { label: t("hero.stat.holders"), value: "128" },
+            { label: t("hero.stat.hectares"), value: "0" },
+            { label: t("hero.stat.tco2"), value: "0" },
+            { label: t("hero.stat.energy"), value: "94" },
+            { label: t("hero.stat.holders"), value: "Testnet" },
           ].map((stat, i) => (
             <motion.div
               key={stat.label}

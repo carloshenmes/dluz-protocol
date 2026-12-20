@@ -13,20 +13,20 @@ const en: Record<string, string> = {
   "nav.team": "Team",
 
   // ─── Hero ───
-  "hero.badge": "Live on Base Sepolia",
+  "hero.badge": "Base Sepolia testnet · CHAR pilot in preparation",
   "hero.title.1": "Protect the ",
   "hero.title.amazonia": "Amazon",
   "hero.title.2": " with ",
   "hero.title.blockchain": "Blockchain",
-  "hero.desc": "Tokenize real carbon credits, generate clean energy, and earn rewards — all on-chain, transparent, and verifiable.",
+  "hero.desc": "A protocol under construction to retire verifiable carbon removal by the kg on Base. Today: testnet, zero backing and a planned CHAR pilot — no number without on-chain proof.",
   "hero.cta": "How It Works",
-  "hero.stat.hectares": "Protected hectares",
-  "hero.stat.tco2": "Tokenized tCO₂",
-  "hero.stat.energy": "MWh generated",
-  "hero.stat.holders": "Active holders",
+  "hero.stat.hectares": "t of backing today",
+  "hero.stat.tco2": "tCO₂ retired",
+  "hero.stat.energy": "automated tests green",
+  "hero.stat.holders": "current phase",
 
   // ─── Amazon ───
-  "amazon.tag": "Real Conservation",
+  "amazon.tag": "A destination, not a promise",
   "amazon.title.1": "The ",
   "amazon.title.highlight": "Amazon",
   "amazon.title.2": " at the heart of the protocol",
@@ -38,8 +38,8 @@ const en: Record<string, string> = {
   "amazon.chain.title": "On-Chain Traceability",
   "amazon.chain.desc": "Each credit is registered on the Base blockchain with verifiable and immutable metadata.",
   "amazon.cta": "View Tokens →",
-  "amazon.stat.area": "12,500 ha",
-  "amazon.stat.area.label": "Protected area",
+  "amazon.stat.area": "0 ha",
+  "amazon.stat.area.label": "Protected area today (no partner yet)",
 
   // ─── How It Works ───
   "how.tag": "Mechanism",
@@ -49,7 +49,7 @@ const en: Record<string, string> = {
   "how.step1.desc": "REDD+ carbon credits are verified by the Verra VCS standard and registered on-chain via CarbonBridge.",
   "how.step1.detail": "Verra VCS + IPFS metadata",
   "how.step2.title": "Tokenization",
-  "how.step2.desc": "Each verified tonne of CO₂ is converted into dCARBON tokens (1:1 backed by BCT) and dENERGY.",
+  "how.step2.desc": "A biochar partner issues CHAR (Toucan, Puro.earth) — in the planned pilot, purchased CHAR will be the interim 1:1 backing. Backing today is zero.",
   "how.step2.detail": "ERC-20 on Base L2",
   "how.step3.title": "Trading & Farming",
   "how.step3.desc": "Tokens can be traded on the integrated DEX or applied to farming pools to generate yield.",
@@ -65,7 +65,7 @@ const en: Record<string, string> = {
   "tokens.dluz.f1": "Governance",
   "tokens.dluz.f2": "Staking",
   "tokens.dluz.f3": "Rewards",
-  "tokens.dcarbon.desc": "Backed 1:1 by BCT (Base Carbon Tonne). Each token represents 1 verified tonne of CO₂.",
+  "tokens.dcarbon.desc": "Interim 1:1 backing in CHAR (Toucan, biochar/Puro.earth) on Base. Backing today is zero: the pilot has not bought CHAR yet.",
   "tokens.dcarbon.f1": "1:1 Backed",
   "tokens.dcarbon.f2": "Retirement",
   "tokens.dcarbon.f3": "Verifiable",
@@ -114,7 +114,7 @@ const en: Record<string, string> = {
   "market.stat3": "Implementation",
   "market.stat4": "Brazilian model",
   "market.cta.title": "Position yourself now",
-  "market.cta.desc": "Start accumulating tokenized carbon credits before the SBCE becomes fully operational.",
+  "market.cta.desc": "Follow the build: a small, verifiable pilot first, SBCE when regulation and partnerships allow. No promise of returns.",
   "market.cta.btn": "Start Staking →",
 
   // ─── Buy dLuz ───
@@ -162,19 +162,19 @@ const en: Record<string, string> = {
   // ─── CarbonBridge ───
   "bridge.title": "Carbon",
   "bridge.title.green": "Bridge",
-  "bridge.desc": "Deposit carbon credits (BCT) and receive dCARBON 1:1. Retire dCARBON to offset emissions permanently and verifiably.",
-  "bridge.bct.label": "BCT BACKING",
+  "bridge.desc": "Testnet panel (Base Sepolia) with a test token. On mainnet, deposits will be in CHAR and retirement by the kg, with on-chain proof.",
+  "bridge.bct.label": "BACKING (TESTNET)",
   "bridge.bct.sub": "locked tonnes",
   "bridge.supply.label": "DCARBON SUPPLY",
   "bridge.supply.sub": "in circulation",
   "bridge.ratio.label": "BACKING RATIO",
   "bridge.ratio.sub": "verifiable backing",
-  "bridge.tab.deposit": "📥 Deposit BCT → dCARBON",
+  "bridge.tab.deposit": "Deposit CHAR (testnet)",
   "bridge.tab.retire": "🔥 Retire dCARBON",
   "bridge.connect": "Connect your wallet to operate.",
-  "bridge.balance.bct": "Your MockBCT balance:",
+  "bridge.balance.bct": "Your test-token balance:",
   "bridge.balance.dcarbon": "Your dCARBON balance:",
-  "bridge.input.deposit": "BCT amount",
+  "bridge.input.deposit": "Amount (testnet)",
   "bridge.input.retire": "dCARBON amount",
   "bridge.reason": "Retirement reason",
   "bridge.reason.placeholder": "E.g.: Flight offset SP → NYC",
@@ -197,10 +197,10 @@ const en: Record<string, string> = {
 
   // ─── CarbonBridge — Backing note ───
   "bridge.note.toggle": "💡 How does the 1:1 backing work?",
-  "bridge.note.p1": "Each dCARBON in circulation is backed by 1 real BCT (Base Carbon Tonne) locked in the CarbonBridge contract. This means 1 dCARBON = 1 verified tonne of CO₂ under the Verra VCS standard.",
-  "bridge.note.p2": "The BCT market price (~$0.08) reflects supply/demand in the voluntary crypto carbon market, not the intrinsic value of one tonne. In the European regulated market (EU ETS), 1 tCO₂ costs €60–90. In Brazil's future SBCE, projections are R$50–150.",
+  "bridge.note.p1": "Each dCARBON in circulation will be backed 1:1 by CHAR (Toucan, biochar/Puro.earth) locked in CarbonBridge. Today, on testnet, real backing is zero — the pilot has not bought CHAR yet.",
+  "bridge.note.p2": "CHAR is the planned interim backing; no price or return is promised. Retirement will be by the kg, with on-chain proof.",
   "bridge.note.p3": "The 1:1 parity is the industry standard — Toucan Protocol, KlimaDAO, and C3 all operate the same way. A 100% Backing Ratio ensures every dCARBON can be verified on-chain.",
-  "bridge.note.deposit": "Deposit: you deliver BCT → receive dCARBON 1:1 (BCT stays locked in the contract)",
+  "bridge.note.deposit": "Deposit (planned): you deliver CHAR → receive dCARBON 1:1 (CHAR stays locked in the contract). Today this panel is testnet only, with a test token.",
   "bridge.note.retire": "Retire: you burn dCARBON → permanent retirement + dLuz reward",
   "bridge.note.source": "Ref: Toucan Protocol · Verra VCS · KlimaDAO",
 
@@ -245,7 +245,7 @@ const en: Record<string, string> = {
   "partners.ipfs.desc": "Decentralized storage for metadata and certificates.",
   "partners.graph.desc": "On-chain data indexing for fast queries.",
   "partners.audit.title": "Audit & Security",
-  "partners.audit.desc": "Contracts verified on BaseScan. Active bug bounty for security researchers. Open source on GitHub.",
+  "partners.audit.desc": "Open code on GitHub, 94 automated tests green. No external audit yet — planned after the pilot, with a grant. Do not deposit meaningful value before it.",
 
   // ─── Team ───
   "team.tag": "Builder",
@@ -286,7 +286,7 @@ const en: Record<string, string> = {
   "faq.q1": "What is dLuz Protocol?",
   "faq.a1": "It's a decentralized protocol that tokenizes real carbon credits (REDD+/VCS) and renewable energy on the Base blockchain. Buy, trade, and retire credits transparently and verifiably.",
   "faq.q2": "How does dCARBON backing work?",
-  "faq.a2": "Each dCARBON is backed 1:1 by BCT (Base Carbon Tonne) locked in the CarbonBridge contract. The Backing Ratio is verifiable on-chain at any time — 1 dCARBON = 1 tonne of CO₂.",
+  "faq.a2": "Each dCARBON will be backed 1:1 by CHAR (Toucan, biochar/Puro.earth) locked in the CarbonBridge contract. Backing today is zero: we are on testnet and the pilot has not bought CHAR yet.",
   "faq.q3": "What happens when I retire dCARBON?",
   "faq.a3": "The token is permanently burned, creating an immutable compensation record on the blockchain. You receive dLuz rewards and a verifiable certificate.",
   "faq.q4": "Do I need KYC to use it?",
@@ -418,7 +418,7 @@ const en: Record<string, string> = {
   "contracts.tag": "Base Sepolia · Chain ID 84532",
   "contracts.title": "Verified Contracts",
   "contracts.subtitle": "Official protocol addresses deployed on testnet. Always verify before interacting.",
-  "contracts.footer": "Mainnet coming soon · Audit in progress",
+  "contracts.footer": "Testnet today · CHAR pilot planned · external audit pending (after the pilot)",
 
   // ─── Bug Bounty — Scope ───
   "bounty.in.1.name": "Smart Contracts",
