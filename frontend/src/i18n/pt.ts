@@ -13,20 +13,20 @@ const pt: Record<string, string> = {
   "nav.team": "Time",
 
   // ─── Hero ───
-  "hero.badge": "Protocolo ativo na Base Sepolia",
+  "hero.badge": "Testnet Base Sepolia · piloto CHAR em preparação",
   "hero.title.1": "Proteja a ",
   "hero.title.amazonia": "Amazônia",
   "hero.title.2": " com ",
   "hero.title.blockchain": "Blockchain",
-  "hero.desc": "Tokenize créditos de carbono reais, gere energia limpa e receba recompensas — tudo on-chain, transparente e verificável.",
+  "hero.desc": "Protocolo em construção para aposentar remoção de carbono verificável por kg na Base. Hoje: testnet, lastro zero e piloto CHAR planejado — nenhum número sem prova on-chain.",
   "hero.cta": "Como Funciona",
-  "hero.stat.hectares": "Hectares protegidos",
-  "hero.stat.tco2": "tCO₂ tokenizados",
-  "hero.stat.energy": "MWh gerados",
-  "hero.stat.holders": "Holders ativos",
+  "hero.stat.hectares": "t de lastro hoje",
+  "hero.stat.tco2": "tCO₂ aposentadas",
+  "hero.stat.energy": "testes automatizados verdes",
+  "hero.stat.holders": "fase atual",
 
   // ─── Amazon ───
-  "amazon.tag": "Conservação Real",
+  "amazon.tag": "Destino, não promessa",
   "amazon.title.1": "A ",
   "amazon.title.highlight": "Amazônia",
   "amazon.title.2": " no coração do protocolo",
@@ -38,8 +38,8 @@ const pt: Record<string, string> = {
   "amazon.chain.title": "Rastreabilidade On-Chain",
   "amazon.chain.desc": "Cada crédito é registrado na blockchain Base com metadados verificáveis e imutáveis.",
   "amazon.cta": "Ver Tokens →",
-  "amazon.stat.area": "12.500 ha",
-  "amazon.stat.area.label": "Área protegida",
+  "amazon.stat.area": "0 ha",
+  "amazon.stat.area.label": "Área protegida hoje (sem parceiro ainda)",
 
   // ─── How It Works ───
   "how.tag": "Mecanismo",
@@ -49,7 +49,7 @@ const pt: Record<string, string> = {
   "how.step1.desc": "Créditos de carbono REDD+ são verificados pelo padrão Verra VCS e registrados on-chain via CarbonBridge.",
   "how.step1.detail": "Verra VCS + IPFS metadata",
   "how.step2.title": "Tokenização",
-  "how.step2.desc": "Cada tonelada de CO₂ verificada é convertida em tokens dCARBON (lastro 1:1 com BCT) e dENERGY.",
+  "how.step2.desc": "Um parceiro de biochar emite CHAR (Toucan, Puro.earth) — no piloto planejado, a compra de CHAR será o lastro interino 1:1. Hoje o lastro é zero.",
   "how.step2.detail": "ERC-20 na Base L2",
   "how.step3.title": "Negociação & Farming",
   "how.step3.desc": "Tokens podem ser negociados na DEX integrada ou aplicados em pools de farming para gerar rendimento.",
@@ -65,7 +65,7 @@ const pt: Record<string, string> = {
   "tokens.dluz.f1": "Governança",
   "tokens.dluz.f2": "Staking",
   "tokens.dluz.f3": "Recompensas",
-  "tokens.dcarbon.desc": "Lastreado 1:1 em BCT (Base Carbon Tonne). Cada token representa 1 tonelada de CO₂ verificada.",
+  "tokens.dcarbon.desc": "Lastro interino 1:1 em CHAR (Toucan, biochar/Puro.earth) na Base. Hoje o lastro é zero: o piloto ainda não comprou CHAR.",
   "tokens.dcarbon.f1": "Lastro 1:1",
   "tokens.dcarbon.f2": "Aposentadoria",
   "tokens.dcarbon.f3": "Verificável",
@@ -114,7 +114,7 @@ const pt: Record<string, string> = {
   "market.stat3": "Implementação",
   "market.stat4": "Modelo brasileiro",
   "market.cta.title": "Posicione-se agora",
-  "market.cta.desc": "Comece a acumular créditos de carbono tokenizados antes do SBCE entrar em operação plena.",
+  "market.cta.desc": "Acompanhe a construção: piloto pequeno e verificável primeiro, SBCE quando a regulação e as parcerias permitirem. Sem promessa de retorno.",
   "market.cta.btn": "Fazer Staking →",
 
   // ─── Buy dLuz ───
@@ -162,19 +162,19 @@ const pt: Record<string, string> = {
   // ─── CarbonBridge ───
   "bridge.title": "Carbon",
   "bridge.title.green": "Bridge",
-  "bridge.desc": "Deposite créditos de carbono (BCT) e receba dCARBON 1:1. Aposente dCARBON para compensar emissões de forma verificável e permanente.",
-  "bridge.bct.label": "BCT BACKING",
+  "bridge.desc": "Painel de testnet (Base Sepolia) com token de teste. Na mainnet, o depósito será em CHAR e a aposentadoria, por kg, com prova on-chain.",
+  "bridge.bct.label": "LASTRO (TESTNET)",
   "bridge.bct.sub": "toneladas travadas",
   "bridge.supply.label": "DCARBON SUPPLY",
   "bridge.supply.sub": "em circulação",
   "bridge.ratio.label": "BACKING RATIO",
   "bridge.ratio.sub": "lastro verificável",
-  "bridge.tab.deposit": "📥 Deposit BCT → dCARBON",
+  "bridge.tab.deposit": "Depositar CHAR (testnet)",
   "bridge.tab.retire": "🔥 Retire dCARBON",
   "bridge.connect": "Conecte sua wallet para operar.",
-  "bridge.balance.bct": "Seu saldo MockBCT:",
+  "bridge.balance.bct": "Seu saldo de token de teste:",
   "bridge.balance.dcarbon": "Seu saldo dCARBON:",
-  "bridge.input.deposit": "Quantidade de BCT",
+  "bridge.input.deposit": "Quantidade (testnet)",
   "bridge.input.retire": "Quantidade de dCARBON",
   "bridge.reason": "Motivo da aposentadoria",
   "bridge.reason.placeholder": "Ex: Compensação de voo SP → NYC",
@@ -197,10 +197,10 @@ const pt: Record<string, string> = {
 
   // ─── CarbonBridge — Nota de lastro ───
   "bridge.note.toggle": "💡 Como funciona o lastro 1:1?",
-  "bridge.note.p1": "Cada dCARBON em circulação é lastreado por 1 BCT (Base Carbon Tonne) real, travado no contrato CarbonBridge. Isso significa que 1 dCARBON = 1 tonelada de CO₂ verificada pelo padrão Verra VCS.",
-  "bridge.note.p2": "O preço de mercado do BCT (~$0,08) reflete a oferta/demanda no mercado voluntário cripto, não o valor intrínseco da tonelada. No mercado regulado europeu (EU ETS), 1 tCO₂ custa €60–90. No futuro SBCE brasileiro, a projeção é R$50–150.",
+  "bridge.note.p1": "Cada dCARBON em circulação terá lastro 1:1 em CHAR (Toucan, biochar/Puro.earth) travado no CarbonBridge. Hoje, em testnet, o lastro real é zero — o piloto ainda não comprou CHAR.",
+  "bridge.note.p2": "O CHAR é o lastro interino planejado; nenhum preço ou retorno é prometido. A aposentadoria será por kg, com prova on-chain.",
   "bridge.note.p3": "A paridade 1:1 é o padrão da indústria — Toucan Protocol, KlimaDAO e C3 operam da mesma forma. O Backing Ratio de 100% garante que todo dCARBON pode ser verificado on-chain.",
-  "bridge.note.deposit": "Deposit: você entrega BCT → recebe dCARBON 1:1 (BCT fica travado no contrato)",
+  "bridge.note.deposit": "Depósito (planejado): você entrega CHAR → recebe dCARBON 1:1 (CHAR fica travado no contrato). Hoje o painel é só testnet, com token de teste.",
   "bridge.note.retire": "Retire: você queima dCARBON → aposentadoria permanente + recompensa em dLuz",
   "bridge.note.source": "Ref: Toucan Protocol · Verra VCS · KlimaDAO",
 
@@ -245,7 +245,7 @@ const pt: Record<string, string> = {
   "partners.ipfs.desc": "Armazenamento descentralizado para metadados e certificados.",
   "partners.graph.desc": "Indexação de dados on-chain para consultas rápidas.",
   "partners.audit.title": "Auditoria & Segurança",
-  "partners.audit.desc": "Contratos verificados no BaseScan. Bug bounty ativo para pesquisadores de segurança. Código aberto no GitHub.",
+  "partners.audit.desc": "Código aberto no GitHub, 94 testes automatizados verdes. Auditoria externa ainda não realizada — prevista após o piloto, com grant. Não deposite valor relevante antes dela.",
 
   // ─── Team ───
   "team.tag": "Builder",
@@ -286,7 +286,7 @@ const pt: Record<string, string> = {
   "faq.q1": "O que é o dLuz Protocol?",
   "faq.a1": "É um protocolo descentralizado que tokeniza créditos de carbono reais (REDD+/VCS) e energia renovável na blockchain Base. Permite comprar, negociar e aposentar créditos de forma transparente e verificável.",
   "faq.q2": "Como o lastro do dCARBON funciona?",
-  "faq.a2": "Cada dCARBON é lastreado 1:1 por BCT (Base Carbon Tonne) travado no contrato CarbonBridge. O Backing Ratio é verificável on-chain a qualquer momento — 1 dCARBON = 1 tonelada de CO₂.",
+  "faq.a2": "Cada dCARBON terá lastro 1:1 em CHAR (Toucan, biochar/Puro.earth) travado no contrato CarbonBridge. Hoje o lastro é zero: estamos em testnet e o piloto ainda não comprou CHAR.",
   "faq.q3": "O que acontece quando aposento dCARBON?",
   "faq.a3": "O token é queimado permanentemente (burn), gerando um registro imutável de compensação na blockchain. Você recebe recompensas em dLuz e um certificado verificável.",
   "faq.q4": "Preciso de KYC para usar?",
@@ -418,7 +418,7 @@ const pt: Record<string, string> = {
   "contracts.tag": "Base Sepolia · Chain ID 84532",
   "contracts.title": "Contratos Verificados",
   "contracts.subtitle": "Endereços oficiais deployados na testnet. Verifique sempre antes de interagir.",
-  "contracts.footer": "Rede principal (mainnet) em breve · Auditoria em andamento",
+  "contracts.footer": "Testnet hoje · piloto CHAR planejado · auditoria externa pendente (após o piloto)",
 
   // ─── Bug Bounty — Scope ───
   "bounty.in.1.name": "Smart Contracts",
@@ -442,6 +442,6 @@ export default pt;
 pt["contracts.tag"] = "Base Sepolia · Chain ID 84532";
 pt["contracts.title"] = "Contratos Verificados";
 pt["contracts.subtitle"] = "Endereços oficiais deployados na testnet. Verifique sempre antes de interagir.";
-pt["contracts.footer"] = "Rede principal (mainnet) em breve · Auditoria em andamento";
+pt["contracts.footer"] = "Testnet hoje · piloto CHAR planejado · auditoria externa pendente (após o piloto)";
 pt["contracts.copy"] = "Copiar endereço";
 pt["contracts.scan"] = "Ver no BaseScan";
