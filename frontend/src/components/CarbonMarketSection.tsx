@@ -122,12 +122,6 @@ export function CarbonMarketSection() {
               <p className="text-lg font-bold text-white">{t("market.cta.title")}</p>
               <p className="text-sm text-gray-400">{t("market.cta.desc")}</p>
             </div>
-            <a
-              href="#farm"
-              className="px-6 py-3 rounded-xl bg-green-500 text-black font-bold hover:bg-green-400 transition-colors whitespace-nowrap"
-            >
-              {t("market.cta.btn")}
-            </a>
           </div>
         </AnimateOnScroll>
       </div>

@@ -22,8 +22,6 @@ export function Header() {
   ];
 
   const moreLinks = [
-    { label: t("nav.buy"), href: "/#comprar" },
-    { label: "Farm", href: "/#farm" },
     { label: t("nav.energy"), href: "/#energia" },
     { label: t("nav.blog"), href: "/#blog" },
     { label: t("nav.faq"), href: "/#faq" },

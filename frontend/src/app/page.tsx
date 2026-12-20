@@ -9,9 +9,6 @@ import { CarbonMarketSection } from "@/components/CarbonMarketSection";
 import { PartnersSection } from "@/components/PartnersSection";
 import { Dashboard } from "@/components/Dashboard";
 import { CarbonBridgePanel } from "@/components/CarbonBridgePanel";
-import { FarmPanel } from "@/components/FarmPanel";
-import { BuyDLuz } from "@/components/BuyDLuz";
-import { SwapPreview } from "@/components/SwapPreview";
 import { TeamSection } from "@/components/TeamSection";
 import { BlogSection } from "@/components/BlogSection";
 import { FAQSection } from "@/components/FAQSection";
@@ -31,14 +28,12 @@ export default function Home() {
       <PartnersSection />
       <Dashboard />
       <CarbonBridgePanel />
-      <SwapPreview />
-      <BuyDLuz />
-      <FarmPanel />
       <TeamSection />
       <BlogSection />
       <FAQSection />
       <NewsletterSection />
       <Footer />
+    {/* DEX, Buy dLuz e Yield Farming ocultados da home: componentes mantidos no repo, fora da pagina (projeto honesto). */}
     </main>
   );
 }
