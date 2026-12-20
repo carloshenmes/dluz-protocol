@@ -5,7 +5,7 @@ import "@openzeppelin/contracts/access/Ownable.sol";
 import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 import "./tokens/DLuzToken.sol";
 import "./tokens/DCarbonToken.sol";
-import "./tokens/DEnergyToken.sol";
+import "./legacy/DEnergyToken.sol";
 
 contract RetirementVault is Ownable, ReentrancyGuard {
     
