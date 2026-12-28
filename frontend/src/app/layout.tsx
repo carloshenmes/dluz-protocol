@@ -11,7 +11,12 @@ export const metadata: Metadata = {
   description:
     "Protocolo brasileiro descentralizado para tokenização e negociação de créditos de carbono na rede Base.",
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/favicon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: "/favicon-180.png",
   },
 };
 
