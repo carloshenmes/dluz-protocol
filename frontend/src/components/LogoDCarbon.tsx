@@ -11,14 +11,3 @@ export function LogoDCarbon({ size = 40 }: { size?: number }) {
     />
   );
 }
-
-
-
-
-
-
-
-
-
-
-
