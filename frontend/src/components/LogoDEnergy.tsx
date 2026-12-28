@@ -11,14 +11,3 @@ export function LogoDEnergy({ size = 40 }: { size?: number }) {
     />
   );
 }
-
-
-
-
-
-
-
-
-
-
-
